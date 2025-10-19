@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://akivalevine.github.io/</loc>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://akivalevine.github.io/pages/about.html</loc>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
+    <loc>https://akivalevine.github.io/pages/food.html</loc>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
+    <loc>https://akivalevine.github.io/pages/travel.html</loc>
+    <changefreq>yearly</changefreq>
+  </url>
+  <url>
+    <loc>https://akivalevine.github.io/pages/projects.html</loc>
+    <changefreq>yearly</changefreq>
+  </url>
+</urlset>

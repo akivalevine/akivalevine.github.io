@@ -1,52 +1,77 @@
-<! DOCTYPE html> 
-<html>
+<!DOCTYPE html>
+<html lang="en">
     <head>
-        <title>Akiva</title>
-        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"> 
-        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script> 
-        <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
-        <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
-        <link rel="preconnect" href="https://fonts.gstatic.com">
+        <meta charset="utf-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+        <title>Akiva — Personal website</title>
+        <meta name="description" content="Akiva Levine's personal website — travel, food, and projects.">
+        <link rel="canonical" href="https://akivalevine.github.io/">
+        <meta name="theme-color" content="#2d2d3a">
+        <link rel="manifest" href="/manifest.webmanifest">
+        <link rel="icon" href="/img/miami bay.png" type="image/png">
+        <meta property="og:title" content="Akiva — Personal website">
+        <meta property="og:description" content="Explore Akiva's travel bucket list, favorite foods, and coding projects.">
+        <meta property="og:type" content="website">
+        <meta property="og:url" content="https://akivalevine.github.io/">
+        <meta property="og:image" content="https://akivalevine.github.io/img/Profilepic.JPG">
+        <meta name="twitter:card" content="summary_large_image">
+        <meta name="twitter:title" content="Akiva — Personal website">
+        <meta name="twitter:description" content="Travel, food, and projects by Akiva.">
+        <meta name="twitter:image" content="https://akivalevine.github.io/img/Profilepic.JPG">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&display=swap" rel="stylesheet">
         <link href="./css/mystyle.css" rel="stylesheet" type="text/css">
-      
-        
-        
+        <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css">
+        <script defer src="https://ajax.googleapis.com/ajax/libs/jquery/3.3.1/jquery.min.js"></script>
+        <script defer src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js"></script>
+        <script defer src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+        <script type="application/ld+json">
+        {
+          "@context": "https://schema.org",
+          "@type": "WebSite",
+          "name": "Akiva",
+          "url": "https://akivalevine.github.io/",
+          "description": "Akiva Levine's personal website — travel, food, and projects.",
+          "publisher": {"@type": "Person", "name": "Akiva Levine"}
+        }
+        </script>
     </head>
     <body>
+        <a class="skip-link" href="#main-content">Skip to content</a>
         <header>
-            <div class="nav-bar">
+            <div class="nav-bar" role="navigation" aria-label="Primary">
                 <ul>
                     <li><a href="./pages/travel.html">Travel</a></li>
                     <li><a href="./pages/food.html">Food</a></li>
                     <li><a href="./pages/projects.html">Projects</a></li>
                     <li><a href="./pages/about.html">About</a></li>
-                    <li><a href="#home">Home</a></li>
+                    <li><a href="#home" aria-current="page">Home</a></li>
                 </ul>
             </div>
          </header>
-        
-        <div class="jumbotron jumbrotron-fluid home-jumbotron" id="home">
+        <main id="main-content">
+        <div class="jumbotron jumbotron-fluid home-jumbotron" id="home">
             <div class="container-fluid text-center">
-                
                 <div class="profile-pic">
-                    <img src="./img/Profilepic.JPG" class="img-fluid avatar mx-auto d-block">
+                    <img src="./img/Profilepic.JPG" class="img-fluid avatar mx-auto d-block" alt="Akiva Levine profile photo" loading="eager" decoding="async">
                 </div>
-                
                 <div class="mytitle">
                     <h1> Hello, My name is Akiva Levine.</h1>
-                    
-                    
                 </div>
-                
-                
                 <div class= "blurb">
                     <h2> I am an aspiring web developer.</h2> <br><br> <p> Nice to meet you!</p>
                 </div>
-                
             </div>
-            
         </div>
+        </main>
+        <script>
+          if ('serviceWorker' in navigator) {
+            window.addEventListener('load', function() {
+              navigator.serviceWorker.register('/service-worker.js');
+            });
+          }
+        </script>
     </body>
     
     
