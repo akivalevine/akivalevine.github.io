@@ -1,0 +1,34 @@
+{
+  "expo": {
+    "name": "SkinLoop",
+    "slug": "skinloop",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "SkinLoop uses the camera so you can capture a skin scan selfie.",
+        "NSPhotoLibraryUsageDescription": "SkinLoop accesses your photos so you can upload a skin scan."
+      }
+    },
+    "android": {
+      "permissions": ["CAMERA", "READ_EXTERNAL_STORAGE"]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow SkinLoop to access your camera to capture a skin scan."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Allow SkinLoop to access your photos to upload a skin scan."
+        }
+      ]
+    ]
+  }
+}
